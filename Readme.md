@@ -1,40 +1,81 @@
-# Hi 👋, I'm Aaditya  Shah
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Aaditya Shah. I build things for Earth, homes, Rust, security, AI and video.">
+</picture>
 
-### Offensive Security Specialist | NASA Global Nominee & Team Lead | Founder of NexHunter Algorithm & Yantra IoT
+I founded **[YantraIoT](https://yantraiot.com)**, where I make a smart touch panel for homes in Nepal, and **NexHunter Algorithm**, my work on AI-assisted penetration testing. Between the two I write desktop apps in Rust and tools for open Earth data. I led a team at NASA Space Apps and was a Global Nominee.
 
-- 🔭 I'm currently working on **Launching Visionary Minds, refining NexHunter Algorithm (AI Pentesting), and finalizing the Yantra IoT smart switch.**
+## Try something I made
 
-- 🌱 I'm currently learning **Advanced AI Prompt Injection vectors, Hardware Hacking (ESP32), and Red Teaming strategies against LLMs.**
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://terratrace.yantraiot.com"><img src="assets/terratrace.jpg" alt="TerraTrace asks: is the Earth changing where you live?"></a>
+<h3>TerraTrace</h3>
+Is the climate changing where you live, or is it only weather? Pick a place, and it tests NASA's record and tells you in plain words.
+<br><br>
+<a href="https://terratrace.yantraiot.com"><b>Open it</b></a> &nbsp; <a href="https://github.com/Aaditya-Shah/terratrace">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://earthscope.yantraiot.com"><img src="assets/earthscope.jpg" alt="EarthScope with a satellite view and live data around it"></a>
+<h3>EarthScope GodView</h3>
+Click anywhere on the globe for its weather, air, soil, hazards and crop prices. Runs on ordinary PHP hosting.
+<br><br>
+<a href="https://earthscope.yantraiot.com"><b>Open it</b></a> &nbsp; <a href="https://github.com/Aaditya-Shah/earthscope-godview">Code</a>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://github.com/Aaditya-Shah/remoterust"><img src="assets/remoterust.jpg" alt="RemoteRust showing all devices as cards"></a>
+<h3>RemoteRust</h3>
+Remote desktop, SSH, file transfer and a shared mouse and keyboard for every computer you own. No account, no subscription.
+<br><br>
+<a href="https://github.com/Aaditya-Shah/remoterust/releases/latest"><b>Download</b></a> &nbsp; <a href="https://github.com/Aaditya-Shah/remoterust">Code</a>
+</td>
+<td valign="top">
+<a href="https://github.com/Aaditya-Shah/stealth-rust-agentic-browser-astra"><img src="assets/aster.jpg" alt="The Aster browser with vertical tabs"></a>
+<h3>Aster</h3>
+A light desktop browser in Rust with vertical tabs, tracker blocking and tabs that sleep when you leave them. Early, and growing.
+<br><br>
+<a href="https://github.com/Aaditya-Shah/stealth-rust-agentic-browser-astra"><b>See the code</b></a>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://yantraiot.com"><img src="assets/yantraiot.jpg" alt="The YantraIoT touch panel"></a>
+<h3>YantraIoT</h3>
+Six touch switches and a fan dial on one glass panel, with an app and Alexa. It keeps working when the internet is down.
+<br><br>
+<a href="https://yantraiot.com"><b>See the panel</b></a>
+</td>
+<td valign="top">
+<a href="https://aaditya-shah.github.io/rust-animate-editor-pages/"><img src="assets/rust-animate-editor.jpg" alt="Rust Animate Editor with an open video"></a>
+<h3>Rust Animate Editor</h3>
+Type an idea and get a finished animated video, with characters, voices, music and effects. One Rust program, any AI model.
+<br><br>
+<a href="https://aaditya-shah.github.io/rust-animate-editor-pages/"><b>About it</b></a>
+</td>
+</tr>
+</table>
 
-- 👯 I'm looking to collaborate on **Open Source Security Tools, AI-driven vulnerability scanners, and innovative IoT hardware projects.**
+### Smaller builds
 
-- 🤝 I'm looking for help with **Scaling AI Models for cybersecurity testing and exploring Quantum Computing concepts.**
+- **[Khabri](https://github.com/Aaditya-Shah/Khabri)** searches the live web and reads you a short briefing in ten Indian languages or English.
+- **[RepairPulse](https://github.com/Aaditya-Shah/repairpulse)** connects customers, repairers and couriers, and checks its own AI predictions. Built with team NexHunter.
+- **[WhatsApp and LM Studio bridge](https://github.com/Aaditya-Shah/Whatsapp-Lmstudio-Local-Ai-Bridge)** answers chats with an AI model that runs on your own computer.
+- **[Bluetooth Control Suite](https://github.com/Aaditya-Shah/bluetooth-control-suite)** controls one Windows laptop from another, without Wi-Fi.
 
-- 💬 Ask me about **Vibe Coding, Ethical Hacking, Full-Stack Architecture, NASA Space Apps, or how to secure your web app against SQLi/XSS.**
+## What I work with
 
-- 📫 How to reach me **Aaditya@yantraiot.com**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
+  <img src="assets/skills-light.svg" height="44" alt="Rust, TypeScript, Python, PHP, C++, Arduino, JavaScript, React, Next.js, Raspberry Pi, Linux, Cloudflare">
+</picture>
 
-  <div align="center">
-<img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg" alt="snake animation" />
-</div>
+Right now I am learning prompt injection, hardware hacking on the ESP32, and red teaming against language models.
 
-- ⚡ Fun fact **I started using Lua , GameGuardians & Cheatengines and configuring routers before I was in the 2nd grade! Also, my ultimate dream is to be a T*** T******R**
+## Work with me
 
-- 👨‍💻 All of my projects are available at **[http://aaditya.earth](http://aaditya.earth)**
+I like open source security tools, AI that finds weaknesses before attackers do, and hardware that people touch every day. If that is you too, write to **[Aaditya@yantraiot.com](mailto:Aaditya@yantraiot.com)** or find me on [LinkedIn](https://linkedin.com/in/skillaaditya), [Medium](https://medium.com/@skillaaditya) and [YouTube](https://youtube.com/Gamingkaraaj).
 
-- 📝 I regularly write articles on **[https://largeskill.yantraiot.com](https://largeskill.yantraiot.com)**
-
-- 📄 Know about my experiences **[https://www.aaditya.earth/data/forbidden/cv.pdf](https://www.aaditya.earth/data/forbidden/cv.pdf)**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/Aaditya-Shah" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="Aaditya-Shah" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/skillaaditya" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="skillaaditya" height="30" width="40" /></a>
-<a href="https://medium.com/@skillaaditya" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@skillaaditya" height="30" width="40" /></a>
-<a href="https://youtube.com/Gamingkaraaj" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="Gamingkaraaj" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/amplify" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="amplify" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/anaconda" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=anaconda" alt="anaconda" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/android" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=androidstudio" alt="android" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/angular" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=angular" alt="angular" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/angularjs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=angular" alt="angularjs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/arduino" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=arduino" alt="arduino" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/aws" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=aws" alt="aws" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/azure" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=azure" alt="azure" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/bash" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=bash" alt="bash" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/blender" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=blender" alt="blender" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/bootstrap" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=bootstrap" alt="bootstrap" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/c" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=c" alt="c" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/canvasjs" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/chartjs" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/chartdotjs/FF6384" alt="chartjs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/dart" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=dart" alt="dart" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/django" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=django" alt="django" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/docker" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=docker" alt="docker" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/electron" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=electron" alt="electron" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/express" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=express" alt="express" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/figma" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=figma" alt="figma" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/firebase" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=firebase" alt="firebase" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/flask" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=flask" alt="flask" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/flutter" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=flutter" alt="flutter" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/gcp" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=gcp" alt="gcp" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/html5" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=html" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/huggingface" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/huggingface" alt="huggingface" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/ifttt" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/ifttt" alt="ifttt" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/illustrator" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=illustrator" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/java" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=java" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/jupyter" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="jupyter" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/keras" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" alt="keras" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/langchain" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/langchain/1C3C3C" alt="langchain" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/laravel" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=laravel" alt="laravel" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/linux" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mariadb" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/matlab" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=matlab" alt="matlab" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/middleman" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ruby/ruby-original.svg" alt="middleman" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mongodb" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mongodb" alt="mongodb" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mysql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nextjs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nextjs" alt="nextjs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nodejs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/numpy" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/ollama" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/ollama" alt="ollama" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/opencv" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=opencv" alt="opencv" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/oracle" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/pandas" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/photoshop" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=photoshop" alt="photoshop" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/php" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=php" alt="php" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postgresql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postgres" alt="postgresql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/pytorch" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=pytorch" alt="pytorch" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/react" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=react" alt="react" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/reactnative" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=react" alt="reactnative" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/ruby" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=ruby" alt="ruby" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/rust" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=rust" alt="rust" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/scikit_learn" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=scikitlearn" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/sculpin" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="sculpin" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/sqlite" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=sqlite" alt="sqlite" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/tensorflow" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=tensorflow" alt="tensorflow" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/typescript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=ts" alt="typescript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/unity" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=unity" alt="unity" width="40" height="40"/> </a></p>
-
-
+<sub>I was writing Lua scripts and setting up routers before second grade. My biggest dream is still to be a T\*\*\* T\*\*\*\*\*\*R.</sub>
