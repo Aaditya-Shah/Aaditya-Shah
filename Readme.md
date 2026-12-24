@@ -1,65 +1,52 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Aaditya Shah. I build things for Earth, Rust, security and AI.">
-</picture>
+<img src="assets/galaxy.svg" width="100%" alt="Aaditya Shah. Offensive security, NASA Space Apps team lead, founder of NexHunter Algorithm, co-founder of YantraIoT. A galaxy where every dot is one of my 85 repositories.">
 
-I founded **NexHunter Algorithm**, my work on AI-assisted penetration testing. Alongside it I write desktop apps in Rust and tools for open Earth data. I led a team at NASA Space Apps and was a Global Nominee.
+I am curious about everything, so I build everything. One week it is a web browser, the next it is a Roblox island, a climate detective or a circuit on my desk. Most experiments stay in my workshop. These four are open, so go and play with them.
 
-## Try something I made
+<p align="center">
+<a href="https://terratrace.yantraiot.com"><img src="assets/card-terratrace.svg" width="49%" alt="TerraTrace: is your climate really changing?"></a>
+<a href="https://earthscope.yantraiot.com"><img src="assets/card-earthscope.svg" width="49%" alt="EarthScope: click the globe, know the place"></a>
+<a href="https://github.com/Aaditya-Shah/remoterust"><img src="assets/card-remoterust.svg" width="49%" alt="RemoteRust: every computer you own, in one app"></a>
+<a href="https://github.com/Aaditya-Shah/stealth-rust-agentic-browser-astra"><img src="assets/card-aster.svg" width="49%" alt="Aster: a light browser, built in Rust"></a>
+</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://terratrace.yantraiot.com"><img src="assets/terratrace.jpg" alt="TerraTrace asks: is the Earth changing where you live?"></a>
-<h3>TerraTrace</h3>
-Is the climate changing where you live, or is it only weather? Pick a place, and it tests NASA's record and tells you in plain words.
-<br><br>
-<a href="https://terratrace.yantraiot.com"><b>Open it</b></a> &nbsp; <a href="https://github.com/Aaditya-Shah/terratrace">Code</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://earthscope.yantraiot.com"><img src="assets/earthscope.jpg" alt="EarthScope with a satellite view and live data around it"></a>
-<h3>EarthScope GodView</h3>
-Click anywhere on the globe for its weather, air, soil, hazards and crop prices. Runs on ordinary PHP hosting.
-<br><br>
-<a href="https://earthscope.yantraiot.com"><b>Open it</b></a> &nbsp; <a href="https://github.com/Aaditya-Shah/earthscope-godview">Code</a>
-</td>
-</tr>
-<tr>
-<td valign="top">
-<a href="https://github.com/Aaditya-Shah/remoterust"><img src="assets/remoterust.jpg" alt="RemoteRust showing all devices as cards"></a>
-<h3>RemoteRust</h3>
-Remote desktop, SSH, file transfer and a shared mouse and keyboard for every computer you own. No account, no subscription.
-<br><br>
-<a href="https://github.com/Aaditya-Shah/remoterust/releases/latest"><b>Download</b></a> &nbsp; <a href="https://github.com/Aaditya-Shah/remoterust">Code</a>
-</td>
-<td valign="top">
-<a href="https://github.com/Aaditya-Shah/stealth-rust-agentic-browser-astra"><img src="assets/aster.jpg" alt="The Aster browser with vertical tabs"></a>
-<h3>Aster</h3>
-A light desktop browser in Rust with vertical tabs, tracker blocking and tabs that sleep when you leave them. Early, and growing.
-<br><br>
-<a href="https://github.com/Aaditya-Shah/stealth-rust-agentic-browser-astra"><b>See the code</b></a>
-</td>
-</tr>
-</table>
+<p align="center">
+Code: <a href="https://github.com/Aaditya-Shah/terratrace">TerraTrace</a>, <a href="https://github.com/Aaditya-Shah/earthscope-godview">EarthScope</a>, <a href="https://github.com/Aaditya-Shah/remoterust">RemoteRust</a>, <a href="https://github.com/Aaditya-Shah/stealth-rust-agentic-browser-astra">Aster</a>
+</p>
 
-### Smaller builds
+<img src="assets/snake.svg" width="100%" alt="A snake eats the stars of my 357 contributions of the last year">
 
-- **[Khabri](https://github.com/Aaditya-Shah/Khabri)** searches the live web and reads you a short briefing in ten Indian languages or English.
-- **[RepairPulse](https://github.com/Aaditya-Shah/repairpulse)** connects customers, repairers and couriers, and checks its own AI predictions. Built with team NexHunter.
-- **[WhatsApp and LM Studio bridge](https://github.com/Aaditya-Shah/Whatsapp-Lmstudio-Local-Ai-Bridge)** answers chats with an AI model that runs on your own computer.
+<img src="assets/playground.svg" width="100%" alt="Roblox worlds, real hardware with the ESP32, and breaking AI safely">
+
+<img src="assets/story.svg" width="100%" alt="Before grade 2: Lua, Cheat Engine and home routers. 2020: joined GitHub. 2025: NASA Space Apps, Global Nominee. 2026: a browser and a remote desktop in Rust. Now: AI security, Roblox and real hardware.">
+
+<img src="assets/tried.svg" width="100%" alt="Things I have tried: browsers, remote desktops, NASA climate tools, Roblox islands, AI pentesting, smart switches, WhatsApp AI bots, circuit simulators, voice news, Bluetooth remotes and more">
+
+<details>
+<summary><b>More experiments you can open</b></summary>
+<br>
+
+- **[Khabri](https://github.com/Aaditya-Shah/Khabri)** searches the live web and reads you the news in ten Indian languages or English.
+- **[RepairPulse](https://github.com/Aaditya-Shah/repairpulse)** connects customers, repairers and couriers. Built with team NexHunter.
+- **[WhatsApp and LM Studio bridge](https://github.com/Aaditya-Shah/Whatsapp-Lmstudio-Local-Ai-Bridge)** answers chats with an AI model on your own computer.
 - **[Bluetooth Control Suite](https://github.com/Aaditya-Shah/bluetooth-control-suite)** controls one Windows laptop from another, without Wi-Fi.
+- **[Pragati Sikshya](https://github.com/Aaditya-Shah/Pragati_Sikshya)** is a learning platform with many small apps inside.
 
-## What I work with
+</details>
 
+<br>
+
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
-  <img src="assets/skills-light.svg" height="44" alt="Rust, TypeScript, Python, PHP, C++, Arduino, JavaScript, React, Next.js, Raspberry Pi, Linux, Cloudflare">
+  <img src="assets/skills-light.svg" height="48" alt="Rust, TypeScript, Python, PHP, C++, Arduino, JavaScript, React, Next.js, Raspberry Pi, Linux, Cloudflare">
 </picture>
+</p>
 
-Right now I am learning prompt injection, hardware hacking on the ESP32, and red teaming against language models.
+<h3 align="center">Got a wild idea? Let's build it.</h3>
 
-## Work with me
-
-I like open source security tools, AI that finds weaknesses before attackers do, and hardware that people touch every day. If that is you too, write to **[Aaditya@yantraiot.com](mailto:Aaditya@yantraiot.com)** or find me on [LinkedIn](https://linkedin.com/in/skillaaditya), [Medium](https://medium.com/@skillaaditya) and [YouTube](https://youtube.com/Gamingkaraaj).
-
-<sub>I was writing Lua scripts and setting up routers before second grade. My biggest dream is still to be a T\*\*\* T\*\*\*\*\*\*R.</sub>
+<p align="center">
+<a href="mailto:Aaditya@yantraiot.com"><b>Aaditya@yantraiot.com</b></a><br>
+<a href="https://linkedin.com/in/skillaaditya">LinkedIn</a> &nbsp;&nbsp; <a href="https://medium.com/@skillaaditya">Medium</a> &nbsp;&nbsp; <a href="https://youtube.com/Gamingkaraaj">YouTube</a>
+<br><br>
+<sub>My biggest dream is still to be a T*** T******R</sub>
+</p>
