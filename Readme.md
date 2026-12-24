@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Aaditya Shah. I build things for Earth, homes, Rust, security, AI and video.">
+  <img src="assets/hero-light.svg" width="100%" alt="Aaditya Shah. I build things for Earth, Rust, security and AI.">
 </picture>
 
-I founded **[YantraIoT](https://yantraiot.com)**, where I make a smart touch panel for homes in Nepal, and **NexHunter Algorithm**, my work on AI-assisted penetration testing. Between the two I write desktop apps in Rust and tools for open Earth data. I led a team at NASA Space Apps and was a Global Nominee.
+I founded **NexHunter Algorithm**, my work on AI-assisted penetration testing. Alongside it I write desktop apps in Rust and tools for open Earth data. I led a team at NASA Space Apps and was a Global Nominee.
 
 ## Try something I made
 
@@ -38,22 +38,6 @@ Remote desktop, SSH, file transfer and a shared mouse and keyboard for every com
 A light desktop browser in Rust with vertical tabs, tracker blocking and tabs that sleep when you leave them. Early, and growing.
 <br><br>
 <a href="https://github.com/Aaditya-Shah/stealth-rust-agentic-browser-astra"><b>See the code</b></a>
-</td>
-</tr>
-<tr>
-<td valign="top">
-<a href="https://yantraiot.com"><img src="assets/yantraiot.jpg" alt="The YantraIoT touch panel"></a>
-<h3>YantraIoT</h3>
-Six touch switches and a fan dial on one glass panel, with an app and Alexa. It keeps working when the internet is down.
-<br><br>
-<a href="https://yantraiot.com"><b>See the panel</b></a>
-</td>
-<td valign="top">
-<a href="https://aaditya-shah.github.io/rust-animate-editor-pages/"><img src="assets/rust-animate-editor.jpg" alt="Rust Animate Editor with an open video"></a>
-<h3>Rust Animate Editor</h3>
-Type an idea and get a finished animated video, with characters, voices, music and effects. One Rust program, any AI model.
-<br><br>
-<a href="https://aaditya-shah.github.io/rust-animate-editor-pages/"><b>About it</b></a>
 </td>
 </tr>
 </table>
