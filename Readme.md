@@ -16,9 +16,10 @@ Code: <a href="https://github.com/Aaditya-Shah/terratrace">TerraTrace</a>, <a hr
 Two of my biggest builds are private. If you want to see them or get them, chat with me on [LinkedIn](https://linkedin.com/in/skillaaditya).
 
 <p align="center">
-<a href="https://linkedin.com/in/skillaaditya"><img src="assets/card-animate.svg" width="49%" alt="Rust Animate Editor: type an idea, get a finished video. Chat on LinkedIn to get it."></a>
+<!-- <a href="https://linkedin.com/in/skillaaditya"><img src="assets/card-animate.svg" width="49%" alt="Rust Animate Editor: type an idea, get a finished video. Chat on LinkedIn to get it."></a>
 <a href="https://linkedin.com/in/skillaaditya"><img src="assets/card-simulators.svg" width="49%" alt="RustSimulators: real circuits, no hardware needed. Chat on LinkedIn to get it."></a>
 </p>
+  -->
 
 <img src="assets/snake.svg" width="100%" alt="A snake eats the stars of my 357 contributions of the last year">
 
