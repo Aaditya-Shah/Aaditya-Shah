@@ -1,6 +1,16 @@
-<img src="assets/galaxy.svg" width="100%" alt="Aaditya Shah. Offensive security, NASA Space Apps team lead, founder of NexHunter Algorithm, co-founder of YantraIoT. A galaxy where every dot is one of my 85 repositories.">
+<img src="assets/galaxy.svg" width="100%" alt="Aaditya Shah. Offensive security, NASA Space Apps team lead, founder of NexHunter Algorithm, co-founder of YantraIoT. I dream it, my AI crew builds it. A galaxy where every dot is one of my 85 repositories.">
 
-I am curious about everything, so I build everything. One week it is a web browser, the next it is a Roblox island, a climate detective or a circuit on my desk. Most experiments stay in my workshop. These four are open, so go and play with them.
+<a href="https://skillaaditya.me"><img src="assets/world.webp" width="100%" alt="Fly through my life: a playable 3D world, from my first games in 2009 to 2027. Click to play it in your browser."></a>
+
+<p align="center">
+<a href="https://skillaaditya.me"><b>Play my world</b></a>, or press <b>Watch the film</b> there and lean back. Tell the idea machine what to build, too.
+</p>
+
+I am curious about everything, so I build everything. I bring the wild idea, decide how it must look and feel, and direct a crew of AI helpers until it works. One week it is a web browser, the next it is a Roblox island, a climate detective or a circuit on my desk.
+
+<img src="assets/crew.svg" width="100%" alt="AI is my crew. I dream it, they build, I test, we break it and build it again. Little robots build a castle out of an idea.">
+
+### Open and ready to try
 
 <p align="center">
 <a href="https://terratrace.yantraiot.com"><img src="assets/card-terratrace.svg" width="49%" alt="TerraTrace: is your climate really changing?"></a>
@@ -15,17 +25,15 @@ Code: <a href="https://github.com/Aaditya-Shah/terratrace">TerraTrace</a>, <a hr
 
 Two of my biggest builds are private. If you want to see them or get them, chat with me on [LinkedIn](https://linkedin.com/in/skillaaditya).
 
-<p align="center">
-<!-- <a href="https://linkedin.com/in/skillaaditya"><img src="assets/card-animate.svg" width="49%" alt="Rust Animate Editor: type an idea, get a finished video. Chat on LinkedIn to get it."></a>
+<!-- <p align="center">
+<a href="https://linkedin.com/in/skillaaditya"><img src="assets/card-animate.svg" width="49%" alt="Rust Animate Editor: type an idea, get a finished video. Chat on LinkedIn to get it."></a>
 <a href="https://linkedin.com/in/skillaaditya"><img src="assets/card-simulators.svg" width="49%" alt="RustSimulators: real circuits, no hardware needed. Chat on LinkedIn to get it."></a>
 </p>
   -->
 
-<img src="assets/snake.svg" width="100%" alt="A snake eats the stars of my 357 contributions of the last year">
-
 <img src="assets/playground.svg" width="100%" alt="Roblox worlds, real hardware with the ESP32, and breaking AI safely">
 
-<img src="assets/story.svg" width="100%" alt="Before grade 2: Lua, Cheat Engine and home routers. 2020: joined GitHub. 2025: NASA Space Apps, Global Nominee. 2026: a browser and a remote desktop in Rust. Now: AI security, Roblox and real hardware.">
+<a href="https://skillaaditya.me"><img src="assets/story.svg" width="100%" alt="How I got here. 2009: Mario and Alien Shooter. 2014: first hack and a home lab. 2018: my own apps and Free Fire. 2020: joined GitHub. 2025: NASA Space Apps, Global Nominee. 2026: a browser and a remote desktop. 2027: what comes next."></a>
 
 <img src="assets/tried.svg" width="100%" alt="Things I have tried: browsers, remote desktops, NASA climate tools, Roblox islands, AI pentesting, smart switches, WhatsApp AI bots, circuit simulators, voice news, Bluetooth remotes and more">
 
@@ -43,18 +51,13 @@ Two of my biggest builds are private. If you want to see them or get them, chat 
 
 <br>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
-  <img src="assets/skills-light.svg" height="48" alt="Rust, TypeScript, Python, PHP, C++, Arduino, JavaScript, React, Next.js, Raspberry Pi, Linux, Cloudflare">
-</picture>
-</p>
+<img src="assets/snake.svg" width="100%" alt="A snake eats the stars of my 371 contributions of the last year">
 
 <h3 align="center">Got a wild idea? Let's build it.</h3>
 
 <p align="center">
 <a href="mailto:Aaditya@yantraiot.com"><b>Aaditya@yantraiot.com</b></a><br>
-<a href="https://linkedin.com/in/skillaaditya">LinkedIn</a> &nbsp;&nbsp; <a href="https://medium.com/@skillaaditya">Medium</a> &nbsp;&nbsp; <a href="https://youtube.com/Gamingkaraaj">YouTube</a>
+<a href="https://skillaaditya.me">Website</a> &nbsp;&nbsp; <a href="https://linkedin.com/in/skillaaditya">LinkedIn</a> &nbsp;&nbsp; <a href="https://medium.com/@skillaaditya">Medium</a> &nbsp;&nbsp; <a href="https://youtube.com/Gamingkaraaj">YouTube</a>
 <br><br>
-<sub>My biggest dream is still to be a T*** T******R</sub>
+<sub>My biggest dream is still to be a T*** T******R. The missing letters are hidden in <a href="https://skillaaditya.me">my world</a>.</sub>
 </p>
