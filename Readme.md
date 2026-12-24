@@ -13,6 +13,13 @@ I am curious about everything, so I build everything. One week it is a web brows
 Code: <a href="https://github.com/Aaditya-Shah/terratrace">TerraTrace</a>, <a href="https://github.com/Aaditya-Shah/earthscope-godview">EarthScope</a>, <a href="https://github.com/Aaditya-Shah/remoterust">RemoteRust</a>, <a href="https://github.com/Aaditya-Shah/stealth-rust-agentic-browser-astra">Aster</a>
 </p>
 
+Two of my biggest builds are private. If you want to see them or get them, chat with me on [LinkedIn](https://linkedin.com/in/skillaaditya).
+
+<p align="center">
+<a href="https://linkedin.com/in/skillaaditya"><img src="assets/card-animate.svg" width="49%" alt="Rust Animate Editor: type an idea, get a finished video. Chat on LinkedIn to get it."></a>
+<a href="https://linkedin.com/in/skillaaditya"><img src="assets/card-simulators.svg" width="49%" alt="RustSimulators: real circuits, no hardware needed. Chat on LinkedIn to get it."></a>
+</p>
+
 <img src="assets/snake.svg" width="100%" alt="A snake eats the stars of my 357 contributions of the last year">
 
 <img src="assets/playground.svg" width="100%" alt="Roblox worlds, real hardware with the ESP32, and breaking AI safely">
