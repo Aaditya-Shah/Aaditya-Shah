@@ -1,4 +1,4 @@
-<img src="assets/galaxy.svg" width="100%" alt="Aaditya Shah. Offensive security, NASA Space Apps team lead, founder of NexHunter Algorithm, co-founder of YantraIoT. I dream it, my AI crew builds it. A galaxy where every dot is one of my 85 repositories.">
+<img src="assets/galaxy.svg" width="100%" alt="Aaditya Shah. Offensive security, NASA Space Apps team lead, founder of NexHunter Algorithm, co-founder of YantraIoT. I dream it, my AI crew builds it. A galaxy where every dot is one of my repositories.">
 
 <a href="https://skillaaditya.me"><img src="assets/world.webp" width="100%" alt="Fly through my life: a playable 3D world, from my first games in 2009 to 2027. Click to play it in your browser."></a>
 
@@ -13,14 +13,28 @@ I am curious about everything, so I build everything. I bring the wild idea, dec
 ### Open and ready to try
 
 <p align="center">
-<a href="https://terratrace.yantraiot.com"><img src="assets/card-terratrace.svg" width="49%" alt="TerraTrace: is your climate really changing?"></a>
-<a href="https://earthscope.yantraiot.com"><img src="assets/card-earthscope.svg" width="49%" alt="EarthScope: click the globe, know the place"></a>
+<a href="https://github.com/Aaditya-Shah/agarclean-Rust-Ultrafast-Agentic-Cleaner"><img src="assets/card-agarclean.svg" width="49%" alt="AgarClean: ultrafast Rust storage purifier, Baobab disk map, auto-zipper and AI agent"></a>
+<a href="https://github.com/Aaditya-Shah/HackerDive"><img src="assets/card-hackerdive.svg" width="49%" alt="Hacker Dive: a fast Rust computer-use agent with built-in local AI models"></a>
+<a href="https://github.com/Aaditya-Shah/HackerEngineOptimization"><img src="assets/card-heo.svg" width="49%" alt="HEO: all-in-one SEO, AEO and GEO platform in Rust with MCP and CLI"></a>
+<a href="https://github.com/Aaditya-Shah/rust-booster"><img src="assets/card-rustbooster.svg" width="49%" alt="Rust Booster: boost every game in one click, written in Rust"></a>
+<a href="https://github.com/Aaditya-Shah/nhsp"><img src="assets/card-nhsp.svg" width="49%" alt="NHSP: a programming language that reads like plain English and runs at Rust speed"></a>
 <a href="https://github.com/Aaditya-Shah/remoterust"><img src="assets/card-remoterust.svg" width="49%" alt="RemoteRust: every computer you own, in one app"></a>
 <a href="https://github.com/Aaditya-Shah/stealth-rust-agentic-browser-astra"><img src="assets/card-aster.svg" width="49%" alt="Aster: a light browser, built in Rust"></a>
+<a href="https://terratrace.yantraiot.com"><img src="assets/card-terratrace.svg" width="49%" alt="TerraTrace: is your climate really changing?"></a>
+<a href="https://earthscope.yantraiot.com"><img src="assets/card-earthscope.svg" width="49%" alt="EarthScope: click the globe, know the place"></a>
 </p>
 
 <p align="center">
-Code: <a href="https://github.com/Aaditya-Shah/terratrace">TerraTrace</a>, <a href="https://github.com/Aaditya-Shah/earthscope-godview">EarthScope</a>, <a href="https://github.com/Aaditya-Shah/remoterust">RemoteRust</a>, <a href="https://github.com/Aaditya-Shah/stealth-rust-agentic-browser-astra">Aster</a>
+Code:
+<a href="https://github.com/Aaditya-Shah/agarclean-Rust-Ultrafast-Agentic-Cleaner">AgarClean</a>,
+<a href="https://github.com/Aaditya-Shah/HackerDive">Hacker Dive</a>,
+<a href="https://github.com/Aaditya-Shah/HackerEngineOptimization">HEO</a>,
+<a href="https://github.com/Aaditya-Shah/rust-booster">Rust Booster</a>,
+<a href="https://github.com/Aaditya-Shah/nhsp">NHSP</a>,
+<a href="https://github.com/Aaditya-Shah/remoterust">RemoteRust</a>,
+<a href="https://github.com/Aaditya-Shah/stealth-rust-agentic-browser-astra">Aster</a>,
+<a href="https://github.com/Aaditya-Shah/terratrace">TerraTrace</a>,
+<a href="https://github.com/Aaditya-Shah/earthscope-godview">EarthScope</a>
 </p>
 
 Two of my biggest builds are private. If you want to see them or get them, chat with me on [LinkedIn](https://linkedin.com/in/skillaaditya).
