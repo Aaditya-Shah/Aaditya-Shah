@@ -65,7 +65,7 @@ Two of my biggest builds are private. If you want to see them or get them, chat 
 
 <br>
 
-<img src="assets/snake.svg" width="100%" alt="A snake eats the stars of my 371 contributions of the last year">
+<img src="assets/snake.svg" width="100%" alt="A snake eats the stars of my 500+ contributions of the last year">
 
 <h3 align="center">Got a wild idea? Let's build it.</h3>
 
